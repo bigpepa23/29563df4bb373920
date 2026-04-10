@@ -1,0 +1,8 @@
+Video URL:
+https://bigpepa23.github.io/player/?list=https://raw.githubusercontent.com/bigpepa23/29563df4bb373920/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://bigpepa23.github.io/player/?list=https://raw.githubusercontent.com/bigpepa23/29563df4bb373920/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/4d010dac7d966c7689c7a15a9ab46b6b.ass
